@@ -1,0 +1,46 @@
+<!doctype html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Tracking App</title>
+        <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+        <link rel="stylesheet" href="geoapp.css"/>
+    <style>
+
+
+
+    </style>
+    </head>
+    <body>
+          <h1>TRACKING APP</h1>
+         <button id="track-button">My Location</button>
+    <div class="table-container">
+    <table>
+        <tr>
+            <th>Latitude</th>
+            <th>Longitude</th>
+        </tr>
+        <tr>
+            <td id="latitude-cell"></td>
+            <td id="longitude-cell"></td>
+        </tr>
+    </table>
+    </div>
+    <select id="map-styles">
+        <label for="map-styles">Choose a Map Style:</label>
+        <option value="osm-standard">Standard</option>
+        <option value="osm-dark">Dark</option>
+        <option value="osm-satellite">Satellite</option>
+    </select>
+        <div id="map"></div>
+        <div class="map-style-selector">
+    
+    
+</div>
+   
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="geoapp.js"></script>
+
+    </body>
+</html>
